@@ -1,3 +1,6 @@
+
+// Consulta 1. Recomendacion social colaborativa
+
 MATCH (u:User {id: "U001"})
       -[:FOLLOWS]->(friend:User)
       -[r:RATED]->(m:Movie)
@@ -14,3 +17,18 @@ RETURN
     count(DISTINCT friend) AS recomendaciones
 
 ORDER BY promedio DESC, recomendaciones DESC, pelicula ASC;
+
+
+// Consulta 2. Camino minimo entre usuarios
+
+MATCH (a:User {id: "U001"}),
+      (b:User {id: "U006"})
+
+MATCH path = shortestPath(
+    (a)-[:FOLLOWS*1..10]->(b)
+)
+
+RETURN
+    path,
+    length(path) AS distancia,
+    [n IN nodes(path) | n.name] AS recorrido;
