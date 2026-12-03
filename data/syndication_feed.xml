@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+
+    <movie id="M001" distributor="Nova Studios">
+        <title>Odisea Interestelar</title>
+        <year>2024</year>
+        <genres>
+            <genre>Sci-Fi</genre>
+            <genre>Adventure</genre>
+        </genres>
+        <director award="true">Elena Rostova</director>
+        <rating>9.1</rating>
+        <technical>
+            <resolution>4K-HDR</resolution>
+            <audio>es-MX</audio>
+            <audio>en-US</audio>
+        </technical>
+    </movie>
+
+    <movie id="M002" distributor="Cosmos Films">
+        <title>Horizonte Cero</title>
+        <year>2025</year>
+        <genres>
+            <genre>Sci-Fi</genre>
+            <genre>Action</genre>
+        </genres>
+        <director award="true">Elena Rostova</director>
+        <rating>8.7</rating>
+        <technical>
+            <resolution>4K-HDR</resolution>
+            <audio>es-MX</audio>
+        </technical>
+    </movie>
+
+    <movie id="M003" distributor="Lunar Pictures">
+        <title>Ecos del Pasado</title>
+        <year>2022</year>
+        <genres>
+            <genre>Drama</genre>
+        </genres>
+        <director award="false">Daniel Rivera</director>
+        <rating>8.2</rating>
+        <technical>
+            <resolution>1080p</resolution>
+            <audio>es-MX</audio>
+        </technical>
+    </movie>
+
+    <movie id="M004" distributor="Vertex Entertainment">
+        <title>Ciudad de Sombras</title>
+        <year>2023</year>
+        <genres>
+            <genre>Thriller</genre>
+            <genre>Action</genre>
+        </genres>
+        <director award="true">Sofia Torres</director>
+        <rating>7.9</rating>
+        <technical>
+            <resolution>4K-HDR</resolution>
+            <audio>en-US</audio>
+        </technical>
+    </movie>
+
+    <movie id="M005" distributor="Aurora Films">
+        <title>Planeta Desconocido</title>
+        <year>2026</year>
+        <genres>
+            <genre>Sci-Fi</genre>
+            <genre>Adventure</genre>
+        </genres>
+        <director award="false">Marcus Lee</director>
+        <rating>8.5</rating>
+        <technical>
+            <resolution>4K-HDR</resolution>
+            <audio>es-MX</audio>
+        </technical>
+    </movie>
+
+    <movie id="M006" distributor="Nova Studios">
+        <title>El Ultimo Recuerdo</title>
+        <year>2021</year>
+        <genres>
+            <genre>Drama</genre>
+        </genres>
+        <director award="false">Daniel Rivera</director>
+        <rating>7.2</rating>
+        <technical>
+            <resolution>1080p</resolution>
+            <audio>es-MX</audio>
+        </technical>
+    </movie>
+
+    <movie id="M007" distributor="Cosmos Films">
+        <title>Universo Paralelo</title>
+        <year>2025</year>
+        <genres>
+            <genre>Sci-Fi</genre>
+        </genres>
+        <director award="true">Sofia Torres</director>
+        <rating>9.0</rating>
+        <technical>
+            <resolution>4K-HDR</resolution>
+            <audio>es-MX</audio>
+        </technical>
+    </movie>
+
+    <movie id="M008" distributor="Lunar Pictures">
+        <title>Camino a Casa</title>
+        <year>2020</year>
+        <genres>
+            <genre>Drama</genre>
+            <genre>Romance</genre>
+        </genres>
+        <director award="false">Laura Mendez</director>
+        <rating>7.0</rating>
+        <technical>
+            <resolution>1080p</resolution>
+            <audio>es-MX</audio>
+        </technical>
+    </movie>
+
+    <movie id="M009" distributor="Vertex Entertainment">
+        <title>Operacion Eclipse</title>
+        <year>2024</year>
+        <genres>
+            <genre>Action</genre>
+        </genres>
+        <director award="false">Marcus Lee</director>
+        <rating>7.5</rating>
+        <technical>
+            <resolution>4K-HDR</resolution>
+            <audio>en-US</audio>
+        </technical>
+    </movie>
+
+    <movie id="M010" distributor="Aurora Films">
+        <title>Mas Alla del Tiempo</title>
+        <year>2026</year>
+        <genres>
+            <genre>Sci-Fi</genre>
+            <genre>Romance</genre>
+        </genres>
+        <director award="true">Elena Rostova</director>
+        <rating>8.9</rating>
+        <technical>
+            <resolution>4K-HDR</resolution>
+            <audio>es-MX</audio>
+            <audio>en-US</audio>
+        </technical>
+    </movie>
+
+</catalog>
