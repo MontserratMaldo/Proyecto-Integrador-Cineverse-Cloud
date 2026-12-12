@@ -1,0 +1,21 @@
+=== ANTES del índice compuesto (COLLSCAN) ===
+{
+  stage: 'COLLSCAN',
+  indexName: 'Ninguno',
+  nReturned: 2,
+  totalDocsExamined: 12,
+  totalKeysExamined: 0,
+  executionTimeMillis: 0
+}
+
+Creando índice compuesto { country: 1, user_id: 1 }...
+
+=== DESPUÉS del índice compuesto (IXSCAN) ===
+{
+  stage: 'FETCH -> IXSCAN',
+  indexName: 'idx_country_user',
+  nReturned: 2,
+  totalDocsExamined: 2,
+  totalKeysExamined: 2,
+  executionTimeMillis: 0
+}

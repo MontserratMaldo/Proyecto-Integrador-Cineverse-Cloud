@@ -1,0 +1,13 @@
+=== 1. Lectura de catálogo XML ===
+Película leída: [MOV-107] Rebel Moon: Parte Uno (2023) - Géneros: Sci-Fi, Acción
+
+=== 2. Ingesta en MongoDB (cineverse_db.media_catalog) ===
+Actualizada (upsert) película MOV-107 en MongoDB. Total en media_catalog: 10
+
+=== 3. Sincronización en Neo4j (cineverse_graph) ===
+Nodo sincronizado en Neo4j: (:Movie {id: 'MOV-107', titulo: 'Rebel Moon: Parte Uno'}) con relaciones [:DIRECTED] e [:IN_GENRE].
+
+=== 4. Recomendación social colaborativa para USR-01 ===
+  1. [MOV-104] Parásitos | Promedio amigos: 5.00 | Recomendado por: Sofía Ramírez
+  2. [MOV-105] Spider-Man: A través del Spider-Verso | Promedio amigos: 5.00 | Recomendado por: Carlos Méndez
+  3. [MOV-103] Ex Machina | Promedio amigos: 4.00 | Recomendado por: Sofía Ramírez
