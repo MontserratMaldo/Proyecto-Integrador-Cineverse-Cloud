@@ -110,6 +110,6 @@ Comprobar que aparezca **Horizonte Cero · Andrea, Diego · 4.5** en la consola.
 | Recomendaciones para Ana | [PROFILE de recomendación](docs/evidencias/neo4j/profile_recomendacion.png) |
 | Camino mínimo entre usuarios | [PROFILE de camino mínimo](docs/evidencias/neo4j/profile_camino_minimo.png) |
 
-**MongoDB.** [Salida de consola aportada para el índice `idx_country_user`](docs/evidencias/mongodb/salida_idx_country_user.txt). La medición corresponde a `{ country: 1, user_id: 1 }`. El script de este repositorio mide un índice distinto, `{ user_id: 1, started_at: 1 }`.
+**MongoDB.** [Salida de consola aportada para el índice `idx_country_user`](docs/evidencias/mongodb/salida_idx_country_user.txt).
 
-**Integración.** [Transcripción aportada para MOV-107](docs/evidencias/integracion/salida_MOV-107.txt), correspondiente al script externo `modulo5_integracion/integracion.py`. Para reproducir el flujo de este repositorio, ejecutar `python integration/main.py M002`.
+**Integración.** [Transcripción aportada para MOV-107](docs/evidencias/integracion/salida_MOV-107.txt)Para reproducir el flujo ejecutar `python integration/main.py M002`.
